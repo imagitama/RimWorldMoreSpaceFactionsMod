@@ -27,8 +27,12 @@ echo "$dllSourcePath -> $dllOutputPath"
 
 cp $dllSourcePath $dllOutputPath
 
-cp -r -Force "About" "$outputPath/About"
-cp -r -Force "Assemblies" "$outputPath/Assemblies"
+Remove-Item "$outputPath\About" -Recurse -Force -ErrorAction SilentlyContinue
+Remove-Item "$outputPath\Assemblies" -Recurse -Force -ErrorAction SilentlyContinue
+
+Copy-Item "About" "$outputPath\About" -Recurse -Force
+Copy-Item "Assemblies" "$outputPath\Assemblies" -Recurse -Force
+
 cp "README.md" "$outputPath"
 cp "LICENSE.md" "$outputPath"
 
