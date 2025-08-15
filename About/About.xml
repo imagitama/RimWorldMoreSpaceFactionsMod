@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ModMetaData>
+  <name>More Space Factions</name>
+  <modVersion>1.0.0</modVersion>
+  <description>
+    Generates more than one faction in the Traders Guild so you have more options for orbital platforms and space traders.\n
+    Apply it to existing saves from the mod options.\n
+    Source: https://github.com/imagitama/RimWorldMoreSpaceFactionsMod
+  </description>
+  <author>Imagitama</author>
+  <packageId>imagitama.morespacefactions</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+</ModMetaData>
